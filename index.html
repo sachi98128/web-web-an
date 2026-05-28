@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Annas Arrigo| TJKT & IT</title>
+    <!-- Menggunakan font Google Inter agar tampilan teks rapi dan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* =================================================== */
+        /* --- ALL CSS STYLE (GAYA TAMPILAN) ----------------- */
+        /* =================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* ANIMASI PERUBAHAN WARNA BACKGROUND */
+        @keyframes ubahWarnaBackground {
+            0%, 45% {
+                background-color: #132342;
+            }
+            50%, 95% {
+                background-color: #090d16;
+            }
+            100% {
+                background-color: #132342;
+            }
+        }
+
+        body {
+            animation: ubahWarnaBackground 20s ease infinite;
+            color: #ffffff;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+            transition: background-color 1s ease;
+        }
+
+        /* --- NAVBAR (NAVIGASI ATAS) --- */
+        header {
+            display: table;
+            width: 100%;
+            padding: 20px 8%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background-color: rgba(9, 13, 22, 0.4);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-container {
+            display: table-row;
+        }
+
+        .nav-logo-area {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .nav-logo-area img {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 12px;
+            background-color: #334155;
+            object-fit: cover;
+        }
+
+        .logo-text {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .logo-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .logo-subtitle {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+
+        .nav-menu-area {
+            display: table-cell;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .nav-menu-area a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu-area a:hover {
+            color: #ffffff;
+        }
+
+        .nav-action-area {
+            display: table-cell;
+            text-align: right;
+            vertical-align: middle;
+            width: 100px;
+        }
+
+        .settings-btn {
+            background-color: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* --- SECTION SYSTEM GENERAL --- */
+        section {
+            padding: 80px 8% 40px 8%;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .main-section-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        /* WARNA KHUSUS BIRU UNTUK JUDUL TENTANG SAYA */
+        .title-blue {
+            color: #38bdf8;
+        }
+
+        .section-desc {
+            font-size: 14px;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+            line-height: 1.5;
+        }
+
+        /* --- SECTION 1: HERO SECTION (HALAMAN UTAMA) --- */
+        .hero-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 140px 4% 60px 4%;
+            display: table;
+        }
+
+        .hero-row {
+            display: table-row;
+        }
+
+        .hero-left {
+            display: table-cell;
+            width: 55%;
+            vertical-align: middle;
+            padding-right: 40px;
+        }
+
+        .hero-right {
+            display: table-cell;
+            width: 45%;
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .badge-group {
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-right: 8px;
+            margin-bottom: 10px;
+            background-color: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #94a3b8;
+        }
+
+        .badge-blue {
+            background-color: rgba(14, 116, 144, 0.2);
+            border: 1px solid rgba(34, 211, 238, 0.3);
+            color: #38bdf8;
+        }
+
+        .hero-left h1 {
+            font-size: 44px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        /* STYLING TEKS GONTA-GANTI (3 DETIK SIKLUS) */
+        .role-switcher-container {
+            height: 24px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .role-wrapper {
+            display: inline-flex;
+            flex-direction: column;
+            text-align: left;
+            animation: gantiTeksPeran 9s cubic-bezier(0.645, 0.045, 0.355, 1) infinite;
+        }
+
+        .role-item {
+            font-size: 16px;
+            color: #38bdf8;
+            font-weight: 600;
+            line-height: 24px;
+            height: 24px;
+        }
+
+        @keyframes gantiTeksPeran {
+            0%, 25% { transform: translateY(0px); }
+            33%, 58% { transform: translateY(-24px); }
+            66%, 91% { transform: translateY(-48px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero-desc {
+            font-size: 15px;
+            color: #cbd5e1;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            max-width: 480px;
+        }
+
+        .info-badge-list {
+            margin-bottom: 30px;
+        }
+
+        .info-badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            background-color: rgba(15, 23, 42, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #e2e8f0;
+            margin-right: 10px;
+            margin-bottom: 12px;
+        }
+
+        .action-buttons {
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-right: 12px;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+        }
+
+        .btn-blue {
+            background-color: #3b82f6;
+            color: #ffffff;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-blue:hover {
+            background-color: #2563eb;
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .btn-cv {
+            background-color: rgba(14, 116, 144, 0.15);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            color: #38bdf8;
+        }
+
+        .stats-group {
+            display: block;
+        }
+
+        .stat-box {
+            display: inline-block;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 12px 20px;
+            min-width: 100px;
+            margin-right: 15px;
+            background-color: rgba(30, 41, 59, 0.2);
+        }
+
+        .stat-number {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        .photo-card {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            max-width: 400px;
+            width: 100%;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .photo-footer-tag {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: rgba(15, 23, 42, 0.6);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .photo-sub-text {
+            font-size: 13px;
+            color: #38bdf8;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+
+        /* --- STYLE SECTION 2: BIDANG MINAT --- */
+        .interest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .interest-card {
+            background-color: rgba(30, 41, 59, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: left;
+            transition: transform 0.3s;
+        }
+
+        .interest-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon-box {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            margin-bottom: 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .interest-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .interest-card p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        .journey-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .journey-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.3) 0%, rgba(15, 23, 42, 0.3) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .journey-card h3 {
+            font-size: 18px;
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .journey-card p {
+            font-size: 14px;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .likes-list {
+            list-style: none;
+        }
+
+        .likes-list li {
+            font-size: 14px;
+            color: #cbd5e1;
+            line-height: 1.6;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .check-icon {
+            color: #10b981;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* --- STYLE SECTION 4: PROYEK --- */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: rgba(15, 23, 42, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 18px;
+            text-align: left;
+            overflow: hidden;
+        }
+
+        .project-placeholder {
+            background-color: rgba(30, 41, 59, 0.2);
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #64748b;
+            font-size: 13px;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .project-placeholder span {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-tag {
+            display: inline-block;
+            font-size: 12px;
+            color: #38bdf8;
+            background-color: rgba(56, 189, 248, 0.08);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+
+        .project-content h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .project-content p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .project-label-small {
+            font-size: 11px;
+            color: #64748b;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-doc {
+            display: inline-block;
+            padding: 6px 16px;
+            font-size: 12px;
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            background-color: rgba(56, 189, 248, 0.05);
+            text-decoration: none;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+
+        .project-tech-tags {
+            margin-top: 5px;
+        }
+
+        .tech-badge {
+            display: inline-block;
+            font-size: 11px;
+            color: #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: rgba(255, 255, 255, 0.03);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        /* --- STYLE SECTION 5: RIWAYAT PENDIDIKAN (TIMELINE) --- */
+        .education-timeline {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: left;
+            position: relative;
+            padding-left: 30px;
+            border-left: 2px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background-color: #38bdf8;
+            border-radius: 50%;
+            left: -37px;
+            top: 5px;
+            box-shadow: 0 0 10px #38bdf8;
+        }
+
+        .timeline-date {
+            font-size: 12px;
+            color: #38bdf8;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .timeline-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+
+        .timeline-desc {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        /* --- STYLE SECTION 6: KONTAK & MEDSOS --- */
+        .socmed-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            padding-bottom: 40px;
+        }
+
+        .socmed-btn {
+            display: flex;
+            align-items: center;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            color: white;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .socmed-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .tiktok {
+            background: linear-gradient(45deg, #010101, #ee1d52, #69c9d0);
+            box-shadow: 0 4px 15px rgba(238, 29, 82, 0.3);
+        }
+        .instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            box-shadow: 0 4px 15px rgba(220, 39, 67, 0.3);
+        }
+        .whatsapp {
+            background-color: #25d366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .socmed-btn span {
+            margin-right: 8px;
+            font-size: 16px;
+        }
+
+        /* RESPONSIVE LAYAR HP */
+        @media (max-width: 850px) {
+            header { padding: 15px 4%; }
+            .hero-left, .hero-right {
+                display: block;
+                width: 100%;
+                padding-right: 0;
+                text-align: center;
+            }
+            .hero-right { margin-top: 40px; }
+            .hero-left h1 { font-size: 32px; }
+            .hero-desc { margin: 0 auto 25px auto; }
+            .journey-grid { grid-template-columns: 1fr; }
+            .main-section-title { font-size: 26px; }
+            .role-switcher-container { display: flex; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR ATAS -->
+    <header>
+        <div class="nav-container">
+            <div class="nav-logo-area">
+                <!-- URL Foto Online untuk Logo Kecil di Navbar -->
+                <img src="fotogw.jpeg" alt="Logo">
+                <div class="logo-text">
+                    <div class="logo-title">Annas</div>
+                    <div class="logo-subtitle">Portofolio TJKT & IT</div>
+                </div>
+            </div>
+            
+            <div class="nav-menu-area">
+                <a href="#tentang">Tentang</a>
+                <a href="#keahlian">Minat</a>
+                <a href="#proyek">Proyek</a>
+                <a href="#pendidikan">Pendidikan</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+            
+            <div class="nav-action-area">
+                <button class="settings-btn">⚙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO CONTAINER (HALAMAN UTAMA) -->
+    <div class="hero-container" id="home">
+        <div class="hero-row">
+            <div class="hero-left">
+                <div class="badge-group">
+                    <span class="badge">👤 Portofolio</span>
+                    <span class="badge badge-blue">⚙ Siswa XI TJKT2</span>
+                </div>
+                <h1>Halo, saya Annas</h1>
+                
+                <div class="role-switcher-container">
+                    <div class="role-wrapper">
+                        <div class="role-item">Siswa SMK Muhammadiyah 1 Surabaya</div>
+                        <div class="role-item">Teknisi</div>
+                        <div class="role-item">Tech Explorer</div>
+                    </div>
+                </div>
+
+                <p class="hero-desc">Tertarik pada komputer, teknologi, elektronika, dan IoT.</p>
+                <div class="info-badge-list">
+                    <div class="info-badge">📍 SMK MUHAMMADIYAH 1 Surabaya</div>
+                    <div class="info-badge">🏫 Siswa XI TJKT</div>
+                    <div class="info-badge">💡 Komputer, jaringan, teknisi & IoT.</div>
+                </div>
+                <div class="action-buttons">
+                    <a href="#proyek" class="btn btn-blue">🚀 Lihat proyek saya</a>
+                    <a href="#kontak" class="btn btn-outline">✉ Hubungi saya</a>
+                    <a href="#" class="btn btn-outline btn-cv">📥 Download CV</a>
+                </div>
+                <div class="stats-group">
+                    <div class="stat-box">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Proyek</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Bidang minat</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="photo-card">
+                    <!-- URL Foto Online Utama di Halaman Depan -->
+                    <img src="fotogw.jpeg" alt="logo">
+                </div>
+                <br>
+                <div class="photo-footer-tag">&lt;/&gt; Programmer</div>
+                <div class="photo-sub-text">Komputer • Teknologi • IoT</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: KEAHLIAN / BIDANG MINAT -->
+    <section id="keahlian">
+        <div class="section-subtitle">KEAHLIAN</div>
+        <h2 class="main-section-title">Bidang Minat</h2>
+        <p class="section-desc">Area yang sedang saya dalami seiring perjalanan di jurusan TJKT.</p>
+        <div class="interest-grid">
+            <div class="interest-card">
+                <div class="icon-box">💻</div>
+                <h3>Komputer & Networking</h3>
+                <p>Dasar komputer, jaringan, and teknologi informasi.</p>
+            </div>
+            <div class="interest-card">
+                <div class="icon-box">💾</div>
+                <h3>Elektronika & IoT</h3>
+                <p>Dasar rangkaian elektronik dan perangkat IoT sederhana.</p>
+            </div>
+            <div class="interest-card">
+                <div class="icon-box">📷</div>
+                <h3>Teknisi</h3>
+                <p>Tertarik pada oprek hadware, custom os dan semacam nyata.</p>
+            </div>
+            <div class="interest-card">
+                <div class="icon-box">🖥️</div>
+                <h3>System Administration</h3>
+                <p>Mengelola dan memelihara infrastruktur server.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: TENTANG SAYA -->
+    <section id="tentang">
+        <h2 class="main-section-title title-blue">TENTANG SAYA</h2>
+        <p class="section-desc">Siswa kelas XI TJKT yang menghubungkan pembelajaran di kelas dengan eksplorasi teknologi di dunia nyata.</p>
+        <div class="journey-grid">
+            <div class="journey-card">
+                <h3>Kenapa teknologi?</h3>
+                <p>Dunia teknologi menggabungkan fisika, matematika, dan kreativitas untuk memecahkan masalah nyata secara efisien.Setiap perangkat, aplikasi, dan sistem adalah bukti bagaimana sains membawa manusia lebih jauh.
+
+Saya senang mempelajari algoritma, pemrograman, dan pengembangan aplikasi secara bertahap. </p>
+            </div>
+            <div class="journey-card">
+                <h3>Yang saya sukai</h3>
+                <ul class="likes-list">
+                    <li><span class="check-icon">✓</span> Mengeksplorasi komputer, jaringan, and perangkat pintar. di waktu senggang saya kadang membaca manhwa/nonton,bermain dan sejenis nya.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PROYEK -->
+    <section id="proyek">
+        <div class="section-subtitle">PROYEK</div>
+        <h2 class="main-section-title">Yang Sedang Dikerjakan</h2>
+        <p class="section-desc">Kumpulan eksperimen dan proyek yang mengasah kemampuan TJKT — dari IoT hingga administrasi sistem.</p>
+        
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-placeholder">
+                    <span>🖼️</span> Placeholder
+                </div>
+                <div class="project-content">
+                    <div class="project-tag">IoT Project</div>
+                    <h3>Air Quality Monitor</h3>
+                    <p>Merancang dan membuat alat untuk mengukur kualitas udara di sekitar.</p>
+                    <div class="project-label-small">Bukti / tautan</div>
+                    <a href="#" class="btn-doc">🔗 Dokumentasi</a>
+                    <div class="project-label-small">Teknologi / fokus</div>
+                    <div class="project-tech-tags">
+                        <span class="tech-badge">Arduino</span>
+                        <span class="tech-badge">Sensor</span>
+                        <span class="tech-badge">IoT</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-placeholder">
+                    <span>🖼️</span> Placeholder
+                </div>
+                <div class="project-content">
+                    <div class="project-tag">Eksperimen</div>
+                    <h3>Web Design</h3>
+                    <p>Membuat desain web untuk memudahkan pengguna dalam mengakses informasi.</p>
+                    <div class="project-label-small">Teknologi / fokus</div>
+                    <div class="project-tech-tags">
+                        <span class="tech-badge">HTML</span>
+                        <span class="tech-badge">CSS</span>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-placeholder">
+                    <span>🖼️</span> Placeholder
+                </div>
+                <div class="project-content">
+                    <div class="project-tag">Game Development</div>
+                    <h3>Prototype Game Roblox</h3>
+                    <p>Membuat prototype game sederhana untuk mengasah kemampuan pemrograman.</p>
+                    <div class="project-label-small">Teknologi / fokus</div>
+                    <div class="project-tech-tags">
+                        <span class="tech-badge">Lua</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: RIWAYAT PENDIDIKAN -->
+    <section id="pendidikan">
+        <div class="section-subtitle">EDUKASI</div>
+        <h2 class="main-section-title">Riwayat Pendidikan</h2>
+        <p class="section-desc">Jejak institusi pendidikan tempat saya menuntut ilmu hingga saat ini.</p>
+        
+        <div class="education-timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">2024 - Sekarang</div>
+                <div class="timeline-title">SMK Muhammadiyah 1 Surabaya</div>
+                <div class="timeline-desc">Jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT). Fokus mempelajari infrastruktur jaringan, administrasi server, sistem komputer, dan implementasi dasar perangkat IoT.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2021 - 2024</div>
+                <div class="timeline-title">SMP MUHAMMADIYAH13 (SMP)</div>
+                <div class="timeline-desc">Mulai aktif mengenal dasar-dasar ilmu komputer, hardware dan sofware serta mempelajari algoritma.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2015 - 2021</div>
+                <div class="timeline-title">SD MUHAMMADIYAH 10 (SD)</div>
+                <div class="timeline-desc">Masa awal menempuh pendidikan formal dasar, membangun minat awal pada dunia komputer, serta rasa ingin tahu yang tinggi pada teknologi gawai/gadget.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: KONTAK & LINK SOSIAL MEDIA -->
+    <section id="kontak">
+        <div class="section-subtitle">KONTAK</div>
+        <h2 class="main-section-title">Hubungi Saya</h2>
+        <p class="section-desc">Mari terhubung! Kamu bisa menyapa saya melalui platform di bawah ini.</p>
+        <div class="socmed-group">
+            <a href="https://instagram.com/mengenazz" target="_blank" class="socmed-btn instagram">
+                <span>📸</span> Instagram
+            </a>
+            
+            <a href="https://tiktok.com/@Yao_chii" target="_blank" class="socmed-btn tiktok">
+                <span>🎵</span> TikTok
+            </a>
+            
+            <a href="https://wa.me/6281232101500" target="_blank" class="socmed-btn whatsapp">
+                <span>💬</span> WhatsApp
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
